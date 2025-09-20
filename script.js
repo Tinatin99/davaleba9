@@ -104,8 +104,6 @@ JavaScript-ის ძირითადი ინსტრუმენტებ�
 
 // console.log("gamarjoba" + " " + userName);
 
-// console.log("gamarjoba" + + userName);
-
 // userName = "TinaAA";
 // console.log(userName);
 
@@ -135,8 +133,8 @@ Data Types (მონაცემთა ტიპები)
 // let x = 15  // number
 // console.log(typeof x);
 
-//  let x = "151"  // string
-//  console.log(typeof x);
+ let x = "151"  // string
+ console.log(typeof x);
 
 
 // "number"
@@ -320,12 +318,12 @@ Variables (ცვლადები)
 
 
 // let userName = "nikolas-sinan";
-// console.log(userName);
+// // console.log(userName);
 
-// let lestName = prompt("what user lest name?");
+// // let lestName = prompt("what user lest name?");
 
 
-// // lestName = "Amanatidi";
+// lestName = "Amanatidi";
 
 // // console.log(lestName);
 
@@ -592,3 +590,4 @@ Temporal Dead Zone – ვერ გამოძახებ, სანამ �
 */
 // <!-- script.js
 // ნაჩვენებია script.js -
+
